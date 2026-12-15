@@ -9,12 +9,8 @@ plugins:
   - search
 
 markdown_extensions:
-  - toc:
-      slugify: !!python/object/apply:pymdownx.slugs.slugify
-        kwds:
-          case: lower
-          percent_encode: true
-    
+  - toc
+
   - pymdownx.arithmatex:  # 此扩展负责识别公式语法
       generic: true       # 设置为 true，将公式原样传给前端库处理
 
